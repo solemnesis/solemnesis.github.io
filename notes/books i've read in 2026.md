@@ -11,13 +11,7 @@ The books I've actually finished reading is only 8 books, but the actual book I'
 
 So, here's the list of the book that successfully ticked on my reading list:
 
-#### [[Three Muses]]
-[[Boxboxbox]]
-[[The Seven Year Slip]]
+- [[Three Muses]]
+- [[Boxboxbox]]
+- [[The Seven Year Slip]]
 
-
-
-
-#### The Seven Year Slip
-
-#### Boxboxboxbox
