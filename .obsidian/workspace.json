@@ -11,10 +11,17 @@
             "id": "7076761c75fd903a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "notes/books i've read in 2026.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "books i've read in 2026"
             }
           }
         ]
@@ -183,5 +190,8 @@
     }
   },
   "active": "7076761c75fd903a",
-  "lastOpenFiles": []
+  "lastOpenFiles": [
+    "library/books/The Seven Year Slip.md",
+    "notes/books i've read in 2026.md"
+  ]
 }
