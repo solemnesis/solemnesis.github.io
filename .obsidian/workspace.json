@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "library/books/Three Muses.md",
+                "file": "library/books/The Seven Year Slip.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "Three Muses"
+              "title": "The Seven Year Slip"
             }
           }
         ]
@@ -102,7 +102,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "library/books/Three Muses.md",
+                "file": "library/books/The Seven Year Slip.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -193,15 +193,16 @@
   },
   "active": "7076761c75fd903a",
   "lastOpenFiles": [
+    "library/books/Ashley Poston.md",
+    "library/books/The Seven Year Slip.md",
+    "library/books/Three Muses.md",
     "databases/books.base",
     "database",
     "library/books/Untitled.md",
     "library/books/t.md",
     "library/books/Days at Morisaki Bookshop.md",
     "databases",
-    "library/books/Three Muses.md",
     "rating/4⭐️.md",
-    "library/books/The Seven Year Slip.md",
     "rating/3.5⭐️.md",
     "rating/3⭐️.md",
     "templates/books template.md",
