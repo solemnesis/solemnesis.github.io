@@ -1,0 +1,12 @@
+{
+  "types": {
+    "aliases": "aliases",
+    "cssclasses": "multitext",
+    "tags": "tags",
+    "film status": "multitext",
+    "director/screenwriter": "multitext",
+    "actor": "multitext",
+    "year": "multitext",
+    "produced": "multitext"
+  }
+}
