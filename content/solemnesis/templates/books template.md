@@ -8,11 +8,5 @@ tags:
   - review
   - book
 description:
+book category:
 ---
->[!info]
->**status**: #read 
->**rating**: [[3⭐️]]
->**author**: 
->**finished date**:
->**description**:
->**tags**:
