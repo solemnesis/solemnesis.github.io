@@ -1,5 +1,5 @@
 ---
 type:
-  - "[[author]]"
+  - "#author"
 books: "[[Three Muses]]"
 ---

@@ -1,7 +1,9 @@
 ---
 status:
   - read
-finished date:
+finished date: 2026-11-17
 author:
   - "[[Martha Anne Toll]]"
+rate:
+  - 3/5⭐️
 ---
