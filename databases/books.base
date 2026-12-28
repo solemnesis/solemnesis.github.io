@@ -10,6 +10,7 @@ views:
     order:
       - file.name
       - author
+      - cover
     sort:
       - property: book category
         direction: ASC
