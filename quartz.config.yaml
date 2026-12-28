@@ -22,7 +22,7 @@ configuration:
       code: IBM Plex Mono
     colors:
       lightMode:
-        light: "#aed2f5"
+        light: "#cfe7ff"
         lightgray: "#e5e5e5"
         gray: "#727272"
         darkgray: "#4e4e4e"
