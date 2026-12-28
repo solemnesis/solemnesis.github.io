@@ -10,6 +10,8 @@ tags:
   - review
   - book
 description:
+book category:
+  - fiction
 ---
 Another atmospheric short story done by a Japanese author. Reminds me of [[Days at Morisaki Bookshop]]. But instead of focusing on a bookshop owner/clerk, Boxboxboxbox takes place in a parcel delivery warehouse, hence its title.
 
