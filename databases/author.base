@@ -1,0 +1,20 @@
+properties:
+  file.name:
+    displayName: name
+  file.backlinks:
+    displayName: books
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.inFolder("library/people")
+        - type.contains("#author")
+    order:
+      - file.name
+      - file.backlinks
+    sort:
+      - property: file.name
+        direction: DESC
+      - property: books
+        direction: ASC

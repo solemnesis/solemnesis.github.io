@@ -1,0 +1,12 @@
+properties:
+  file.name:
+    displayName: name
+views:
+  - type: table
+    name: View
+    filters:
+      and:
+        - file.inFolder("notes")
+    sort:
+      - property: file.name
+        direction: ASC
