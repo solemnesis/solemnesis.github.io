@@ -243,10 +243,10 @@ plugins:
         - tags
         - aliases
         - author
-	- rating
-	- status
-	- finished date
-	- book category
+        - rating
+        - status
+        - finished date
+        - book category
       excludedProperties: []
       hidePropertiesView: false
     order: 5
