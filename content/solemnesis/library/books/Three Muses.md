@@ -9,7 +9,6 @@ rate:
 ---
 > [!info] 
 > **Title:** Three Muses
-> **Penulis:** [[Martha Anne Toll]] 
+> **Author:** [[Martha Anne Toll]] 
 > **Status:** #read
-> **Rate**: [[3.5/5⭐️]]
-> 
+> **Rating**: [[3⭐️]]

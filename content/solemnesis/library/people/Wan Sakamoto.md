@@ -1,0 +1,5 @@
+---
+type:
+  - "#author"
+books: "[[Boxboxbox]]"
+---
