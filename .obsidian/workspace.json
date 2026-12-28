@@ -1,27 +1,20 @@
 {
   "main": {
-    "id": "ce9e0de7048d6b39",
+    "id": "4df0719d13c9b521",
     "type": "split",
     "children": [
       {
-        "id": "87af6a264cd4d3bb",
+        "id": "f1593c9470525002",
         "type": "tabs",
         "children": [
           {
-            "id": "7076761c75fd903a",
+            "id": "8ad50b0525f8037b",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "library/people/Satoshi Yagisawa.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "Satoshi Yagisawa"
+              "title": "New tab"
             }
           }
         ]
@@ -30,15 +23,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "941747176df65b22",
+    "id": "1b2461d5026f2795",
     "type": "split",
     "children": [
       {
-        "id": "dd444035578e82e9",
+        "id": "0e5533d2b457f4b5",
         "type": "tabs",
         "children": [
           {
-            "id": "63b79a93ff699161",
+            "id": "64a7ec90e10da3fb",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -53,7 +46,7 @@
             }
           },
           {
-            "id": "51c9f6f7558b9909",
+            "id": "cf39911def0f09ce",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -70,7 +63,7 @@
             }
           },
           {
-            "id": "790d0fdde3854640",
+            "id": "390cbb0c6c19b52e",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -89,20 +82,19 @@
     "width": 300
   },
   "right": {
-    "id": "185938a2fbf70610",
+    "id": "629c2161a5433faa",
     "type": "split",
     "children": [
       {
-        "id": "d24139d0878b0898",
+        "id": "970b9b24b8c6b0ac",
         "type": "tabs",
         "children": [
           {
-            "id": "a2af1645d0286c02",
+            "id": "42c1b38ba278ec9b",
             "type": "leaf",
             "state": {
               "type": "backlink",
               "state": {
-                "file": "databases/film & tv.base",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -116,7 +108,7 @@
             }
           },
           {
-            "id": "6c60db62da3cee9b",
+            "id": "2194b92f761f5897",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -129,7 +121,7 @@
             }
           },
           {
-            "id": "ca86a9e60a29f2c8",
+            "id": "ef37e1d15b70bf01",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -144,7 +136,7 @@
             }
           },
           {
-            "id": "208e38fccae6eee1",
+            "id": "3524e0d5e858453d",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -158,7 +150,7 @@
             }
           },
           {
-            "id": "2ea1de9ea746dc50",
+            "id": "8e3a279b0a1515ec",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -171,8 +163,7 @@
               "title": "Outline"
             }
           }
-        ],
-        "currentTab": 3
+        ]
       }
     ],
     "direction": "horizontal",
@@ -181,7 +172,6 @@
   },
   "left-ribbon": {
     "hiddenItems": {
-      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -191,41 +181,6 @@
       "bases:Create new base": false
     }
   },
-  "active": "63b79a93ff699161",
-  "lastOpenFiles": [
-    "databases/author.base",
-    "databases/film & tv.base",
-    "notes/books i've read in 2026.md",
-    "databases/notes.base",
-    "databases/actor.base",
-    "databases/books.base",
-    "library/film/Marie Antoinette (2006).md",
-    "library/books/Boxboxbox.md",
-    "library/books/Days at Morisaki Bookshop.md",
-    "library/people/Satoshi Yagisawa.md",
-    "library/people/Ashley Poston.md",
-    "library/people/Kirsten Dunst.md",
-    "templates/year/2006.md",
-    "templates/year",
-    "library/people/Sofia Coppola.md",
-    "templates/Director template.md",
-    "templates/Actor template.md",
-    "rating/5⭐️.md",
-    "templates/film template.md",
-    "library/books/Three Muses.md",
-    "library/books/The Seven Year Slip.md",
-    "database",
-    "library/books/Untitled.md",
-    "library/books/t.md",
-    "databases",
-    "rating/4⭐️.md",
-    "rating/3.5⭐️.md",
-    "rating/3⭐️.md",
-    "templates/books template.md",
-    "library/people/Wan Sakamoto.md",
-    "library/people/Martha Anne Toll.md",
-    "templates/properties/read.md",
-    "templates/properties",
-    "index.md"
-  ]
+  "active": "8ad50b0525f8037b",
+  "lastOpenFiles": []
 }
