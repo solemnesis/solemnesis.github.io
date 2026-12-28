@@ -247,7 +247,9 @@ plugins:
         - status
         - finished date
         - book category
-      excludedProperties: []
+      excludedProperties:
+        - modified
+        - title
       hidePropertiesView: false
     order: 5
     layout:
