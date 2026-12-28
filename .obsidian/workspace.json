@@ -11,13 +11,17 @@
             "id": "7076761c75fd903a",
             "type": "leaf",
             "state": {
-              "type": "bases",
+              "type": "markdown",
               "state": {
-                "file": "databases/author.base",
-                "viewName": "View"
+                "file": "library/people/Satoshi Yagisawa.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
               },
-              "icon": "lucide-table",
-              "title": "author"
+              "icon": "lucide-file",
+              "title": "Satoshi Yagisawa"
             }
           }
         ]
@@ -187,18 +191,18 @@
       "bases:Create new base": false
     }
   },
-  "active": "7076761c75fd903a",
+  "active": "63b79a93ff699161",
   "lastOpenFiles": [
+    "databases/author.base",
     "databases/film & tv.base",
     "notes/books i've read in 2026.md",
     "databases/notes.base",
     "databases/actor.base",
-    "databases/author.base",
     "databases/books.base",
     "library/film/Marie Antoinette (2006).md",
     "library/books/Boxboxbox.md",
     "library/books/Days at Morisaki Bookshop.md",
-    "Satoshi Yagisawa.md",
+    "library/people/Satoshi Yagisawa.md",
     "library/people/Ashley Poston.md",
     "library/people/Kirsten Dunst.md",
     "templates/year/2006.md",
