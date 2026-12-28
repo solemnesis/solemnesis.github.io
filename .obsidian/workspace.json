@@ -1,20 +1,27 @@
 {
   "main": {
-    "id": "4df0719d13c9b521",
+    "id": "ce9e0de7048d6b39",
     "type": "split",
     "children": [
       {
-        "id": "f1593c9470525002",
+        "id": "87af6a264cd4d3bb",
         "type": "tabs",
         "children": [
           {
-            "id": "8ad50b0525f8037b",
+            "id": "7076761c75fd903a",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "index.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "index"
             }
           }
         ]
@@ -23,15 +30,15 @@
     "direction": "vertical"
   },
   "left": {
-    "id": "1b2461d5026f2795",
+    "id": "941747176df65b22",
     "type": "split",
     "children": [
       {
-        "id": "0e5533d2b457f4b5",
+        "id": "dd444035578e82e9",
         "type": "tabs",
         "children": [
           {
-            "id": "64a7ec90e10da3fb",
+            "id": "63b79a93ff699161",
             "type": "leaf",
             "state": {
               "type": "file-explorer",
@@ -46,7 +53,7 @@
             }
           },
           {
-            "id": "cf39911def0f09ce",
+            "id": "51c9f6f7558b9909",
             "type": "leaf",
             "state": {
               "type": "search",
@@ -63,7 +70,7 @@
             }
           },
           {
-            "id": "390cbb0c6c19b52e",
+            "id": "790d0fdde3854640",
             "type": "leaf",
             "state": {
               "type": "bookmarks",
@@ -82,15 +89,15 @@
     "width": 300
   },
   "right": {
-    "id": "629c2161a5433faa",
+    "id": "185938a2fbf70610",
     "type": "split",
     "children": [
       {
-        "id": "970b9b24b8c6b0ac",
+        "id": "d24139d0878b0898",
         "type": "tabs",
         "children": [
           {
-            "id": "42c1b38ba278ec9b",
+            "id": "a2af1645d0286c02",
             "type": "leaf",
             "state": {
               "type": "backlink",
@@ -108,7 +115,7 @@
             }
           },
           {
-            "id": "2194b92f761f5897",
+            "id": "6c60db62da3cee9b",
             "type": "leaf",
             "state": {
               "type": "outgoing-link",
@@ -121,7 +128,7 @@
             }
           },
           {
-            "id": "ef37e1d15b70bf01",
+            "id": "ca86a9e60a29f2c8",
             "type": "leaf",
             "state": {
               "type": "tag",
@@ -136,7 +143,7 @@
             }
           },
           {
-            "id": "3524e0d5e858453d",
+            "id": "208e38fccae6eee1",
             "type": "leaf",
             "state": {
               "type": "all-properties",
@@ -150,7 +157,7 @@
             }
           },
           {
-            "id": "8e3a279b0a1515ec",
+            "id": "2ea1de9ea746dc50",
             "type": "leaf",
             "state": {
               "type": "outline",
@@ -172,6 +179,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "obsidian-git:Open Git source control": false,
       "switcher:Open quick switcher": false,
       "graph:Open graph view": false,
       "canvas:Create new canvas": false,
@@ -181,6 +189,11 @@
       "bases:Create new base": false
     }
   },
-  "active": "8ad50b0525f8037b",
-  "lastOpenFiles": []
+  "active": "7076761c75fd903a",
+  "lastOpenFiles": [
+    "notes/books i've read in 2026.md",
+    "library/books/Boxboxbox.md",
+    "library/books/Days at Morisaki Bookshop.md",
+    "library/books/The Seven Year Slip.md"
+  ]
 }
