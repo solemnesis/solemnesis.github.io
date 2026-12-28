@@ -1,5 +1,4 @@
 ---
-title:
 status:
   - read
 rating:
@@ -10,3 +9,10 @@ tags:
   - book
 description:
 ---
+>[!info]
+>**status**: #read 
+>**rating**: [[3⭐️]]
+>**author**: 
+>**finished date**:
+>**description**:
+>**tags**:

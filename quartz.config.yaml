@@ -10,7 +10,8 @@ configuration:
   baseUrl: solemnesis.github.io/
   ignorePatterns:
     - private
-    - templates
+    - template
+    - "**/templates/**"
     - .obsidian
   theme:
     fontOrigin: googleFonts
