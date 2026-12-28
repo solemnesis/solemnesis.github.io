@@ -1,0 +1,14 @@
+views:
+  - type: cards
+    name: View
+    filters:
+      or:
+        - file.inFolder("library/film")
+        - file.inFolder("library/tv")
+    order:
+      - file.name
+      - rating
+      - actor
+      - director/screenwriter
+    imageAspectRatio: 1.5
+    image: note.cover

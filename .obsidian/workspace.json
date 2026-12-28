@@ -13,14 +13,32 @@
             "state": {
               "type": "bases",
               "state": {
-                "file": "databases/books.base",
+                "file": "databases/film & tv.base",
                 "viewName": "View"
               },
               "icon": "lucide-layout-grid",
-              "title": "books"
+              "title": "film & tv"
+            }
+          },
+          {
+            "id": "164655ace6bcab3e",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "library/film/Marie Antoinette (2006).md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Marie Antoinette (2006)"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -98,7 +116,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "databases/books.base",
+                "file": "library/film/Marie Antoinette (2006).md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -187,13 +205,25 @@
       "bases:Create new base": false
     }
   },
-  "active": "7076761c75fd903a",
+  "active": "164655ace6bcab3e",
   "lastOpenFiles": [
-    "library/people/Ashley Poston.md",
+    "databases/film & tv.base",
     "databases/books.base",
+    "library/books/Boxboxbox.md",
+    "library/books/Days at Morisaki Bookshop.md",
+    "Satoshi Yagisawa.md",
+    "library/film/Marie Antoinette (2006).md",
+    "library/people/Ashley Poston.md",
+    "library/people/Kirsten Dunst.md",
+    "templates/year/2006.md",
+    "templates/year",
+    "library/people/Sofia Coppola.md",
+    "templates/Director template.md",
+    "templates/Actor template.md",
+    "rating/5⭐️.md",
+    "templates/film template.md",
     "library/books/Three Muses.md",
     "library/books/The Seven Year Slip.md",
-    "library/books/Days at Morisaki Bookshop.md",
     "database",
     "library/books/Untitled.md",
     "library/books/t.md",
@@ -205,7 +235,6 @@
     "library/people/Wan Sakamoto.md",
     "library/people/Martha Anne Toll.md",
     "notes/books i've read in 2026.md",
-    "library/books/Boxboxbox.md",
     "templates/properties/read.md",
     "templates/properties",
     "index.md"
