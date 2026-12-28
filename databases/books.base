@@ -10,9 +10,12 @@ views:
     order:
       - file.name
       - author
-      - cover
     sort:
       - property: book category
         direction: ASC
       - property: file.mtime
         direction: DESC
+    image: note.cover
+    imageFit: contain
+    imageAspectRatio: 1.5
+    cardSize: 190
