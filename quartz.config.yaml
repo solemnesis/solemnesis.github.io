@@ -1,6 +1,6 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 configuration:
-  pageTitle: Quartz 5
+  pageTitle: tinkerbits.
   pageTitleSuffix: ""
   enableSPA: true
   enablePopovers: true
@@ -144,6 +144,11 @@ plugins:
     enabled: true
   - source: "@quartz-community/explorer"
     enabled: true
+    option:
+      title: "library"
+      folderClickBehavior: collapse
+      folderDefaultState: collapsed
+      useSavedstate: true
     layout:
       position: left
       priority: 50
@@ -250,6 +255,8 @@ plugins:
       excludedProperties:
         - modified
         - title
+        - note status
+        - published
       hidePropertiesView: false
     order: 5
     layout:
