@@ -1,0 +1,17 @@
+views:
+  - type: cards
+    name: View
+    filters:
+      and:
+        - file.folder == "library/books"
+    groupBy:
+      property: book category
+      direction: ASC
+    order:
+      - file.name
+      - author
+    sort:
+      - property: book category
+        direction: ASC
+      - property: file.mtime
+        direction: DESC
