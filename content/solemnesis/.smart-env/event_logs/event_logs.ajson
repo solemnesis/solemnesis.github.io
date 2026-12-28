@@ -242,3 +242,7 @@
 "event_logs:sources:reimport_started": {"key":"sources:reimport_started","ct":21,"first_at":1798463789737,"last_at":1798468844459,"class_name":"EventLog","event_sources":{"run_re_import":21}},
 "event_logs:sources:reimport_progress": {"key":"sources:reimport_progress","ct":21,"first_at":1798463789741,"last_at":1798468844465,"class_name":"EventLog","event_sources":{"run_re_import":21}},
 "event_logs:sources:reimport_completed": {"key":"sources:reimport_completed","ct":21,"first_at":1798463789743,"last_at":1798468844470,"class_name":"EventLog","event_sources":{"run_re_import":21}},
+"event_logs:sources:opened": {"key":"sources:opened","ct":44,"first_at":1798463610897,"last_at":1798468867623,"class_name":"EventLog","event_sources":{"active-leaf-change":44}},
+"event_logs:sources:modified": {"key":"sources:modified","ct":730,"first_at":1798463613640,"last_at":1798468860108,"class_name":"EventLog","event_sources":{"obsidian:workspace.editor-change":572,"obsidian:vault.modify":158}},
+"event_logs:sources:modified": {"key":"sources:modified","ct":748,"first_at":1798463613640,"last_at":1798468896124,"class_name":"EventLog","event_sources":{"obsidian:workspace.editor-change":583,"obsidian:vault.modify":165}},
+"event_logs:sources:modified": {"key":"sources:modified","ct":750,"first_at":1798463613640,"last_at":1798468904839,"class_name":"EventLog","event_sources":{"obsidian:workspace.editor-change":584,"obsidian:vault.modify":166}},
