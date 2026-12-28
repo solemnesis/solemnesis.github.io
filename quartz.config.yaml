@@ -7,7 +7,7 @@ configuration:
   analytics:
     provider: plausible
   locale: en-US
-  baseUrl: solemnesis.github.io/quartz-publish
+  baseUrl: solemnesis.github.io/
   ignorePatterns:
     - private
     - templates
